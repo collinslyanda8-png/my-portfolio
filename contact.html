@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collins Lyanda — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">CI // MONEYGAR</a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="academic.html">Academic</a></li>
+          <li><a href="hobbies.html">Hobbies &amp; Sonic Vault</a></li>
+          <li><a href="cinema.html">Cinema</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="eyebrow">DIRECT CHANNELS</p>
+    <h1>Connect With Collins</h1>
+
+    <div class="hero-grid">
+      <section class="vault-card">
+        <img src="images/profile.jpg" alt="Collins Lyanda contact card portrait" class="responsive-img card-img" style="object-position: center top;">
+        <h2>Social &amp; Academic Links</h2>
+        <ul class="track-list">
+          <li><span>Email</span> <a href="mailto:collinslyanda8@gmail.com">collinslyanda8@gmail.com</a></li>
+          <li><span>Instagram</span> <a href="https://instagram.com/moneygar_" target="_blank" rel="noopener">@moneygar_</a></li>
+          <li><span>LinkedIn</span> <a href="https://www.linkedin.com/search/results/all/?keywords=Dellins" target="_blank" rel="noopener">Dellins</a></li>
+          <li><span>YouTube Playlist</span> <a href="https://www.youtube.com/results?search_query=moneygar+bst&sp=EgIQAw%253D%253D" target="_blank" rel="noopener">moneygar bst</a></li>
+        </ul>
+      </section>
+
+      <section class="vault-card">
+        <h2>Send a Direct Note</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-muted);">Reach out regarding Environmental Science research, GIS collaboration, or web development.</p>
+        <form action="submit.php" method="post">
+          <div>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="sender_name" placeholder="Enter your name" required maxlength="80">
+          </div>
+          <div>
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="sender_email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required maxlength="1000"></textarea>
+          </div>
+          <!-- spam trap: humans leave this empty -->
+          <div style="position:absolute;left:-9999px" aria-hidden="true">
+            <label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Collins Lyanda (CI // MONEYGAR) &bull; ICS 2216 Portfolio</p>
+  </footer>
+</body>
+</html>
